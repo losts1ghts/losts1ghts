@@ -10,6 +10,4 @@ Hi there,<br>I'm Jahaan Dhamecha currently studying at MLR Institute of Technolo
 ### ✍️ Words of Wisdom
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
----
-[![](https://komarev.com/ghpvc/?username=losts1ghts&icon=0&color=0)](https://visitcount.itsvg.in)
 
