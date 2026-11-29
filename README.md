@@ -7,7 +7,7 @@
         </a>
       </td>
       <td align="left" valign="middle">
-        <h1><a href="https://your-project.vercel.app">That's me</a></h1>
+        <h1><a href="https://jahaan-portfolio.vercel.app/">That's me</a></h1>
         <h2>Jahaan Dhamecha</h2>
         <p>Computer Science &amp; Engineering<br>Philomath</p>
         <p>
