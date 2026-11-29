@@ -13,7 +13,7 @@
         <p>
           <a href="https://github.com/losts1ghts">GitHub</a> ·
           <a href="https://www.linkedin.com/in/jahaan-dhamecha/">LinkedIn</a> ·
-          <a href="mailto:jahaan.exe@gmail.com">Email</a> ·
+          <a href="mailto:jahaan.exe@gmail.com">Email</a>
         </p>
       </td>
     </tr>
